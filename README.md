@@ -54,16 +54,6 @@ Sistem menggunakan array sebagai tempat penyimpanan data buku dan menerapkan kon
 
 ---
 
-## 🔄 Flowchart Alur Program
-
-Alur program dimulai dari menu utama, kemudian pengguna memilih jenis akun.
-
-Sistem mengarahkan pengguna ke menu sesuai peran yang dipilih. Untuk akun Member, Admin, dan Pustakawan, sistem melakukan proses login terlebih dahulu.
-
-Setelah berhasil login, pengguna dapat menjalankan fitur sesuai hak aksesnya. Program kembali ke menu utama hingga pengguna memilih keluar.
-
----
-
 ## 💻 Cara Kerja Setiap Fitur dalam Kodingan C
 
 ### 1. Menu Pengunjung (`menuPengunjung()`)
