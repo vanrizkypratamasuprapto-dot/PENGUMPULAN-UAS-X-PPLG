@@ -197,12 +197,6 @@ Setelah berhasil login, pengguna dapat menjalankan fitur sesuai hak aksesnya. Pr
 
 ---
 
-## 🔄 Flowchart
-
-<img width="8592" height="6512" alt="Flowchart Diagram drawio" src="https://github.com/user-attachments/assets/8fa155bd-9a71-47b6-9493-22dcc9d34163" />
-
----
-
 ## 📊 Use Case Diagram
 
 <img width="534" height="362" alt="Use Cace Diagram drawio" src="https://github.com/user-attachments/assets/8ecd7762-f6ee-49cd-aad8-efa170d04e8a" />
